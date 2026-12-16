@@ -8446,7 +8446,7 @@ let pendingRoutineEntries = {};  // আর ব্যবহার হচ্ছে
 // ═══════════════════ শিক্ষক মাস্টার ডাটাবেস ═══════════════════
 const SEED_TEACHERS = [];
 
-const TEACHERS_STORAGE_KEY = 'madrasa_teachers_v3';
+const TEACHERS_STORAGE_KEY = 'jamiah_shekh_abdullah_teachers_v1';
 
 // ═══════════════════ গ্রেগরিয়ান মাস ডাটাবেস ═══════════════════
 const GREG_MONTHS = [
@@ -9193,7 +9193,7 @@ let records = [];
 let settings = { madrasaName: '', madrasaNameAr: '', address: '', year: '২০২৪-২০২৫', logo: '' };
 
 const STORAGE_KEY = 'madrasa_asbaq_records_v3';
-const SETTINGS_KEY = 'madrasa_asbaq_settings_v3';
+const SETTINGS_KEY = 'jamiah_shekh_abdullah_settings_v1';
 
 // ═══════════════════ পরীক্ষার পূর্ণমান ও পাশ নম্বর ডিফল্ট ═══════════════════
 // configData.examMarks থেকে লোড হবে; না থাকলে এই ডিফল্ট ব্যবহার হবে
@@ -39755,7 +39755,7 @@ window.seedConfigToFirestore = async function() {
 };
 // Firestore থেকে কনফিগ লোড (cache সহ)
 window.loadConfigFromFirestore = async function() {
-    const CACHE_KEY = 'madrasa_config_cache_v3';
+    const CACHE_KEY = 'jamiah_shekh_abdullah_config_cache_v1';
     
     // ★ ১. প্রথমে লোকাল স্টোরেজ থেকে ডাটা লোড করি (এটি অফলাইনেও কাজ করবে)
     const cached = localStorage.getItem(CACHE_KEY);
